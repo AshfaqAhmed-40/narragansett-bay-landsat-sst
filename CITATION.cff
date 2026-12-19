@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the article below."
+title: "Narragansett Bay Landsat SST: code for four decades of estuarine temperature variability"
+authors:
+  - family-names: Ahmed
+    given-names: Ashfaq
+    orcid: "https://orcid.org/0009-0003-0561-0916"
+license: MIT
+repository-code: "https://github.com/AshfaqAhmed-40/narragansett-bay-landsat-sst"
+preferred-citation:
+  type: article
+  title: "Estuarine temperature variability: Integrating four decades of remote sensing observations and in-situ sea surface measurements"
+  authors:
+    - family-names: Ahmed
+      given-names: Ashfaq
+    - family-names: Fox-Kemper
+      given-names: Baylor
+    - family-names: Watkins
+      given-names: Daniel M.
+    - family-names: Wexler
+      given-names: Daniel
+    - family-names: Wilhelmus
+      given-names: Monica M.
+  journal: "Remote Sensing of Environment"
+  volume: 322
+  start: 114643
+  year: 2025
+  doi: "10.1016/j.rse.2025.114643"
