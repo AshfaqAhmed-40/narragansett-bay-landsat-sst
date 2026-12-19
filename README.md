@@ -76,33 +76,22 @@ pytest                                # 7 tests with known answers
 
 ![Synthetic demo](figures/python/synthetic_demo.png)
 
-**MATLAB (paper figures from the archived data):**
-
-```matlab
-cd matlab
-run_all_figures      % runs every figure whose data are present
-```
-
-Figures 1b, 6, 7, 9 (Mt. Hope Bay), 11 and 12 run with the data included here. Figures 6b (Narragansett Bay map), 8, 9 (Narragansett Bay) and 10 need the large files from the [Brown Digital Repository](https://doi.org/10.26300/pqpe-fe67); see [`data/README.md`](data/README.md). Requires MATLAB R2022a or later with the Statistics and Signal Processing Toolboxes.
+**MATLAB (original scripts):** the archived figure scripts are in [`matlab/`](matlab), unchanged. Download the data from the [Brown Digital Repository](https://doi.org/10.26300/pqpe-fe67) and set the data path at the top of each script; see [`data/README.md`](data/README.md).
 
 ## Repository layout
 
 ```
-├── matlab/              Paper figure scripts (config → calculations → plot)
-│   ├── config.m         The only file with paths
-│   ├── run_all_figures.m
-│   └── utils/           Land mask, axis style, colormaps, figure export
+├── matlab/              Original archived figure scripts (unchanged)
 ├── src/nbsst/           Python reimplementation: bias, trend, EOF, tides
 ├── tests/               Unit tests with known answers
 ├── examples/            Synthetic end-to-end demo
 ├── data/                Small .mat files and a data dictionary
-├── figures/paper/       Figures from the published article
-└── docs/CHANGES.md      Corrections relative to the archived code
+└── figures/paper/       Figures from the published article
 ```
 
-## Reproducibility notes
+## Reproducibility
 
-The MATLAB scripts are cleaned versions of the code archived with the paper. A few issues found during cleanup were fixed, and two items are flagged for verification; all are listed in [`docs/CHANGES.md`](docs/CHANGES.md). The Python package is an independent reimplementation of the methods, verified on synthetic data; the published numbers come from the MATLAB workflow.
+The MATLAB scripts in `matlab/` are the scripts archived with the paper at https://doi.org/10.26300/pqpe-fe67, included unchanged. The published article and that archive are the reference for all results.
 
 ## Citation
 
